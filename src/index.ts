@@ -28,7 +28,6 @@ const app = new App({
 
 
     app.command('/announce', async ({ command, ack, respond }) => {
-        console.log("ANNOUNCE COMMAND RECEIVED!");
         await ack();
 
         await respond({ 
