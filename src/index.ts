@@ -29,12 +29,12 @@ const app = new App({
 
     app.command('/announce', async ({ command, ack, respond }) => {
 
-    await ack();
+        await ack();
 
-    await respond({ 
-        text:`ATTENTION ATTENTION!! ✨${command.text}✨ is happening now!!!! JOIN THE HUDDLE! GO GO GO GO!`,
-        response_type: 'in_channel'
-    });
+        await respond({ 
+            text:`ATTENTION ATTENTION!! ✨${command.text}✨ is happening now!!!! JOIN THE HUDDLE! GO GO GO GO!`,
+            response_type: 'in_channel'
+        });
     });
 
     await app.start(process.env.PORT || 3000);
